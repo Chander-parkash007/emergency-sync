@@ -50,6 +50,7 @@ public class HospitalResource {
     private void onCreate(){
         createdAt = Instant.now();
         updatedAt = Instant.now();
+        lastUpdatedAt = Instant.now();
     }
 
     @PreUpdate
