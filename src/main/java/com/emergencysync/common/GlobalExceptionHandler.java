@@ -62,7 +62,7 @@ public class GlobalExceptionHandler {
     public ResponseEntity<ErrorResponse> handleIllState(IllegalStateException ex){
         return ResponseEntity.status(HttpStatus.UNAUTHORIZED).body(
                 ErrorResponse.builder()
-                        .status(401)
+                        .status(422)
                         .message(ex.getMessage())
                         .timestamp(Instant.now())
                         .build()

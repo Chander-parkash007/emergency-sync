@@ -2,6 +2,7 @@ package com.emergencysync.ambulance.dto;
 
 import com.emergencysync.ambulance.domain.AmbulanceStatus;
 import com.emergencysync.user.domain.User;
+import com.fasterxml.jackson.annotation.JsonProperty;
 import lombok.AllArgsConstructor;
 import lombok.Builder;
 import lombok.Data;
@@ -23,6 +24,7 @@ public class AmbulanceResponse {
     private Double latitude;
     private Instant locationUpdatedAt;
     private UUID assignedUserId;
+    @JsonProperty("isActive")
     private boolean isActive;
     private Instant createdAt;
     private Instant updatedAt;

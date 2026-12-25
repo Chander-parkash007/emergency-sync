@@ -108,6 +108,7 @@ public class AmbulanceService {
 
     private AmbulanceResponse toResponse(Ambulance ambulance){
         return AmbulanceResponse.builder()
+                .id(ambulance.getId())
                 .vehicleNo(ambulance.getVehicleNo())
                 .registrationNo(ambulance.getRegistrationNo())
                 .status(ambulance.getStatus())
